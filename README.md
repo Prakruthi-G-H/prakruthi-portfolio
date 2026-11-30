@@ -5,3 +5,4 @@ A personal portfolio website showcasing my profile, technical skills, projects, 
 # Built With
 
 - React.js
+- JavaScript
