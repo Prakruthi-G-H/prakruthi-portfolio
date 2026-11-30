@@ -7,3 +7,4 @@ A personal portfolio website showcasing my profile, technical skills, projects, 
 - React.js
 - JavaScript
 - HTML5
+- CSS3
