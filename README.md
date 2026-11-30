@@ -1,8 +1,8 @@
-## Prakruthi G H — Personal Portfolio
+# Prakruthi G H — Personal Portfolio
 
 A personal portfolio website showcasing my profile, technical skills, projects, education, and coding profiles.
 
-# Built With
+## Built With
 
 - React.js
 - JavaScript
