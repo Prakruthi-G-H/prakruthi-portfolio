@@ -1,0 +1,67 @@
+
+/* ---------- Coding Profiles Section ---------- */
+
+.coding {
+    min-height: 99vh;
+    padding: 90px 10%;
+    background: #080d24;
+    position: relative;
+}
+
+.coding-intro {
+    margin-top: 18px;
+    color: #b9bad0;
+    font-size: 15px;
+}
+
+.coding-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.coding-card {
+    padding: 28px;
+    background: #141b38;
+    border: 1px solid #292d52;
+    border-radius: 16px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.coding-card:hover {
+    transform: translateY(-5px);
+    border-color: #8055cf;
+    box-shadow: 0 12px 30px rgba(124, 58, 237, 0.16);
+}
+
+.coding-card h3 {
+    color: #ffffff;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.coding-card p {
+    color: #b9bad0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.coding-card span {
+    color: #c084fc;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* ---------- Mobile Responsiveness ---------- */
+
+@media (max-width: 650px) {
+    .coding {
+        padding: 65px 6%;
+    }
+
+    .coding-grid {
+        grid-template-columns: 1fr;
+    }
+}

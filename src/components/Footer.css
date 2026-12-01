@@ -1,0 +1,33 @@
+
+/* ---------- Footer Section ---------- */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 10%;
+    background: #05091a;
+    color: white;
+    font-size: 14px;
+    border-top: 1px solid #29264d;
+}
+
+.footer a {
+    color: #c084fc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+/* ---------- Mobile Responsiveness ---------- */
+
+@media (max-width: 650px) {
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

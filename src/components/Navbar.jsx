@@ -1,6 +1,12 @@
+import { useState } from "react";
 import "./Navbar.css";
 
 function Navbar() {
+    const [menuOpen, setMenuOpen] = useState(false);
+
+    const closeMenu = () => {
+        setMenuOpen(false);
+    };
 
     return (
         <nav className="navbar">
@@ -9,41 +15,39 @@ function Navbar() {
                 Prakruthi <span>G H</span>
             </h2>
 
-            <div className="nav-links">
+            <button
+                className="menu-toggle"
+                onClick={() => setMenuOpen(!menuOpen)}
+                aria-label="Toggle navigation menu"
+                aria-expanded={menuOpen}
+            >
+                {menuOpen ? "✕" : "☰"}
+            </button>
 
-                <a href="#home">Home</a>
+            <div className={`nav-menu ${menuOpen ? "active" : ""}`}>
 
-                <a href="#about">About</a>
+                <div className="nav-links">
+                    <a href="#home" onClick={closeMenu}>Home</a>
+                    <a href="#about" onClick={closeMenu}>About</a>
+                    <a href="#skills" onClick={closeMenu}>Skills</a>
+                    <a href="#projects" onClick={closeMenu}>Projects</a>
+                    <a href="#coding" onClick={closeMenu}>Coding Profiles</a>
+                    <a href="#education" onClick={closeMenu}>Education</a>
+                    <a href="#contact" onClick={closeMenu}>Contact</a>
+                </div>
 
-                <a href="#skills">Skills</a>
+                <a
+                    href="/resume/Prakruth_G_H___Resume.pdf"
+                    className="resume-button"
+                    download="Prakruthi_G_H_Resume.pdf"
+                    onClick={closeMenu}
+                >
+                    Download Resume
+                </a>
 
-                <a href="#projects">Projects</a>
-
-                <a href="#contact">Contact</a>
-                <a href="#coding">Coding Profiles</a>
-
-                <a href="#education">Education</a>
             </div>
-
-      <a
-  href="/resume/Prakruthi_G_H___Resume.pdf"
-  className="resume-button"
-  download="Prakruthi_G_H_Resume.pdf"
->
-  Download Resume
-</a>
-{/* <a
-  href="/resume/Prakruthi_G_H___Resume.pdf"
-  className="resume-button"
-  target="_blank"
-  rel="noreferrer"
->
-  View Resume
-</a> */}
-
         </nav>
     );
-
 }
 
 export default Navbar;

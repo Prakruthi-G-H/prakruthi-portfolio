@@ -1,0 +1,98 @@
+
+/* ---------- About Section ---------- */
+
+.about {
+    min-height: 99vh;
+    padding: 90px 10%;
+    background: #0c122b;
+    position: relative;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-text {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+}
+
+.about-text h3 {
+    font-size: 24px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.about-text p {
+    color: #b9bad0;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.about-text .primary-button {
+    margin-top: 10px;
+}
+
+/* Detail Cards */
+
+.about-details {
+    display: grid;
+    gap: 18px;
+}
+
+.detail-card {
+    padding: 24px;
+    border: 1px solid #292d52;
+    border-radius: 14px;
+    background: #141b38;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.detail-card:hover {
+    transform: translateY(-4px);
+    border-color: #8055cf;
+    box-shadow: 0 12px 30px rgba(124, 58, 237, 0.15);
+}
+
+.detail-number {
+    display: inline-block;
+    color: #c084fc;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.detail-card h4 {
+    color: #ffffff;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.detail-card p {
+    color: #b9bad0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ---------- Mobile Responsiveness ---------- */
+
+@media (max-width: 650px) {
+    .about {
+        padding: 65px 6%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-text h3 {
+        font-size: 21px;
+    }
+}

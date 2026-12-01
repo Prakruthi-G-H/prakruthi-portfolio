@@ -1,0 +1,62 @@
+
+/* ---------- Section Navigation Arrows ---------- */
+
+.section-navigation {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 35px;
+    pointer-events: none;
+}
+
+.section-arrow {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.section-arrow svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: #c084fc;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 5px rgba(168, 85, 247, 0.5));
+}
+
+.previous-arrow:hover {
+    transform: translateX(-6px);
+}
+
+.next-arrow:hover {
+    transform: translateX(6px);
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 650px) {
+    .section-navigation {
+        padding: 0 15px;
+        bottom: 15px;
+    }
+
+    .section-arrow {
+        width: 40px;
+        height: 40px;
+    }
+
+    .section-arrow svg {
+        width: 28px;
+        height: 28px;
+    }
+}

@@ -1,0 +1,67 @@
+
+/* ---------- Education Section ---------- */
+
+.education {
+    padding: 90px 10%;
+    background: #0c122b;
+    position: relative;
+}
+
+.education-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: grid;
+    gap: 20px;
+}
+
+.education-card {
+    padding: 26px 30px;
+    border-left: 4px solid #a855f7;
+    border-radius: 10px;
+    background: #141b38;
+    transition: transform 0.25s ease;
+}
+
+.education-card:hover {
+    transform: translateX(5px);
+}
+
+.education-year {
+    display: inline-block;
+    color: #c084fc;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.education-card h3 {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.education-card h4 {
+    color: #b9bad0;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #c084fc;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ---------- Mobile Responsiveness ---------- */
+
+@media (max-width: 650px) {
+    .education {
+        padding: 65px 6%;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+}
