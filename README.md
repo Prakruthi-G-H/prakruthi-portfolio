@@ -15,3 +15,4 @@ A personal portfolio website showcasing my profile, technical skills, projects, 
 - Responsive portfolio design
 - About Me section
 - Projects showcase
+- Coding profiles
