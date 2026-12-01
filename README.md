@@ -11,3 +11,5 @@ A personal portfolio website showcasing my profile, technical skills, projects, 
 - Vite
 
 ## Features
+
+- Responsive portfolio design
