@@ -13,3 +13,4 @@ A personal portfolio website showcasing my profile, technical skills, projects, 
 ## Features
 
 - Responsive portfolio design
+- About Me section
