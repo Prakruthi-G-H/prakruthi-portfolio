@@ -9,3 +9,5 @@ A personal portfolio website showcasing my profile, technical skills, projects, 
 - HTML5
 - CSS3
 - Vite
+
+## Features
