@@ -3,6 +3,7 @@
 Welcome to my personal developer portfolio! 👋
 
 I'm an aspiring Java Full Stack Developer passionate about building practical software applications, solving problems, and continuously improving my development skills. 
+This portfolio showcases my technical skills, projects, education, coding profiles, and contact information.
 
 ## Built With
 
