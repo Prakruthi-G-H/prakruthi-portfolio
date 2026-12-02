@@ -1,6 +1,6 @@
 # Prakruthi G H | Developer Portfolio
 
-A personal portfolio website showcasing my profile, technical skills, projects, education, and coding profiles.
+Welcome to my personal developer portfolio! 👋
 
 ## Built With
 
