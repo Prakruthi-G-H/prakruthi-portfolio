@@ -9,6 +9,8 @@ This portfolio showcases my technical skills, projects, education, coding profil
 
 [View My Portfolio](https://prakruthi-portfolio.vercel.app/)
 
+## ✨ Features
+
 ## Built With
 
 - React.js
