@@ -13,6 +13,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Modern dark-themed UI with purple accents
 - Responsive design for desktop and mobile devices
 - Smooth scrolling between sections
+- Interactive navigation bar with mobile menu
 
 ## Built With
 
