@@ -14,6 +14,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Responsive design for desktop and mobile devices
 - Smooth scrolling between sections
 - Interactive navigation bar with mobile menu
+- Previous and next section navigation arrows
 
 ## Built With
 
