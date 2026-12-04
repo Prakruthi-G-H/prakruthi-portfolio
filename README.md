@@ -15,6 +15,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Smooth scrolling between sections
 - Interactive navigation bar with mobile menu
 - Previous and next section navigation arrows
+- Dedicated sections for About, Skills, Projects, Coding Profiles, Education, and Contact
 
 ## Built With
 
