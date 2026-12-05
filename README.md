@@ -17,6 +17,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Previous and next section navigation arrows
 - Dedicated sections for About, Skills, Projects, Coding Profiles, Education, and Contact
 - Resume download option
+- Social and coding platform links.
 
 ## Built With
 
