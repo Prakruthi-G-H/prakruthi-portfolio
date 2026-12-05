@@ -19,6 +19,8 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Resume download option
 - Social and coding platform links.
 
+## 🛠️ Tech Stack
+
 ## Built With
 
 - React.js
