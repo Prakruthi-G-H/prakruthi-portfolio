@@ -20,7 +20,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Social and coding platform links.
 
 ## 🛠️ Tech Stack
-| Technology |
+| Technology | Purpose |
 
 ## Built With
 
