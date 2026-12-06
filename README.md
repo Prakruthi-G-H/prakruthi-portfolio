@@ -22,6 +22,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 ## 🛠️ Tech Stack
 | Technology | Purpose |
 | React.js | Frontend development |
+| JavaScript | Application functionality |
 
 ## Built With
 
