@@ -24,6 +24,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 |----------------------|----------------------------------------------|
 | React.js | Frontend development |
 | JavaScript | Application functionality |
+| CSS3 | Styling and responsive design |
 
 ## Built With
 
