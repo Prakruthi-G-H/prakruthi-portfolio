@@ -26,6 +26,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 | JavaScript | Application functionality |
 | CSS3 | Styling and responsive design |
 | Vite | Development server and build tool |
+| Git & GitHub | Version control |
 
 ## Built With
 
