@@ -43,3 +43,5 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - Coding profiles
 
 ## Author
+
+Prakruthi G H
