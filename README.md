@@ -30,13 +30,6 @@ This portfolio showcases my technical skills, projects, education, coding profil
 | Git & GitHub | Version control |
 | Vercel | Deployment |
 
-## Built With
-
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Vite
 
 ## Features
 
