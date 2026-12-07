@@ -28,6 +28,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 | CSS3 | Styling and responsive design |
 | Vite | Development server and build tool |
 | Git & GitHub | Version control |
+| Vercel | Deployment |
 
 ## Built With
 
