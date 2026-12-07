@@ -1,4 +1,4 @@
-# Prakruthi G H | Developer Portfolio
+  # Prakruthi G H | Developer Portfolio
 
 Welcome to my personal developer portfolio! 👋
 
@@ -41,3 +41,5 @@ This portfolio showcases my technical skills, projects, education, coding profil
 - About Me section
 - Projects showcase
 - Coding profiles
+
+## Author
