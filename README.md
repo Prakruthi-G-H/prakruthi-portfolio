@@ -30,6 +30,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 | Git & GitHub | Version control |
 | Vercel | Deployment |
 
+## 📂 Project Structure
 
 
 
