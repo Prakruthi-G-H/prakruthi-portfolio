@@ -36,6 +36,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 prakruthi-portfolio/
 │
 ├── public/
+│   └── resume/
 ```
 
 ## Author
