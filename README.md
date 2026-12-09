@@ -31,12 +31,7 @@ This portfolio showcases my technical skills, projects, education, coding profil
 | Vercel | Deployment |
 
 
-## Features
 
-- Responsive portfolio design
-- About Me section
-- Projects showcase
-- Coding profiles
 
 ## Author
 
