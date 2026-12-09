@@ -34,7 +34,8 @@ This portfolio showcases my technical skills, projects, education, coding profil
 
 ``` bash
 prakruthi-portfolio/
-
+│
+├── public/
 ```
 
 ## Author
