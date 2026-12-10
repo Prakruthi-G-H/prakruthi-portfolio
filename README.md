@@ -41,6 +41,7 @@ prakruthi-portfolio/
 │
 ├── src/
 │   ├── components/
+│   │   ├── Navbar.jsx
 ```
 
 ## Author
