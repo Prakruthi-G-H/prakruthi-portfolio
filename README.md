@@ -40,6 +40,7 @@ prakruthi-portfolio/
 │       └── Prakruthi_G_H___Resume.pdf
 │
 ├── src/
+│   ├── components/
 ```
 
 ## Author
