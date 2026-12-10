@@ -38,6 +38,7 @@ prakruthi-portfolio/
 ├── public/
 │   └── resume/
 │       └── Prakruthi_G_H___Resume.pdf
+│
 ```
 
 ## Author
