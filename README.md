@@ -45,6 +45,7 @@ prakruthi-portfolio/
 │   │   ├── Navbar.css
 │   │   ├── Home.jsx
 │   │   ├── Home.css
+│   │   ├── About.jsx
 ```
 
 ## Author
