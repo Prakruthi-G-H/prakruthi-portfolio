@@ -50,6 +50,7 @@ prakruthi-portfolio/
 │   │   ├── Skills.jsx
 │   │   ├── Skills.css
 │   │   ├── Projects.jsx
+│   │   ├── Projects.css
 ```
 
 ## Author
