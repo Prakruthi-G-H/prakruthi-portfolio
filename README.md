@@ -48,6 +48,7 @@ prakruthi-portfolio/
 │   │   ├── About.jsx
 │   │   ├── About.css
 │   │   ├── Skills.jsx
+│   │   ├── Skills.css
 ```
 
 ## Author
