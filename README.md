@@ -63,6 +63,7 @@ prakruthi-portfolio/
 │   │   └── SectionNavigation.css
 │   │
 │   ├── App.jsx
+│   ├── index.css
 ```
 
 ## Author
