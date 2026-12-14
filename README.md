@@ -57,6 +57,7 @@ prakruthi-portfolio/
 │   │   ├── Education.css
 │   │   ├── Contact.jsx
 │   │   ├── Contact.css
+│   │   ├── Footer.jsx
 ```
 
 ## Author
