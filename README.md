@@ -60,6 +60,7 @@ prakruthi-portfolio/
 │   │   ├── Footer.jsx
 │   │   ├── Footer.css
 │   │   ├── SectionNavigation.jsx
+│   │   └── SectionNavigation.css
 ```
 
 ## Author
