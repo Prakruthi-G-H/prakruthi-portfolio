@@ -68,6 +68,7 @@ prakruthi-portfolio/
 │   
 ├── index.html
 ├── package.json
+└── vite.config.js
 ```
 
 ## Author
