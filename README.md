@@ -71,6 +71,8 @@ prakruthi-portfolio/
 └── vite.config.js
 ```
 
+## 🚀 Getting Started
+
 ## Author
 
 Prakruthi G H
