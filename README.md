@@ -65,7 +65,8 @@ prakruthi-portfolio/
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
-│   │
+│   
+├── index.html
 ```
 
 ## Author
