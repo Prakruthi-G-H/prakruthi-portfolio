@@ -67,6 +67,7 @@ prakruthi-portfolio/
 │   └── main.jsx
 │   
 ├── index.html
+├── package.json
 ```
 
 ## Author
