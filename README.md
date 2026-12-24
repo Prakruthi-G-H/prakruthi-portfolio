@@ -77,6 +77,7 @@ prakruthi-portfolio/
 
  - Node.js
  - npm
+ - Git
 
 Follow these steps to run the project locally.
 
