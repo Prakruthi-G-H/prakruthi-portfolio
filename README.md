@@ -73,6 +73,8 @@ prakruthi-portfolio/
 
 ## 🚀 Getting Started
 
+ Prerequisites
+
 Follow these steps to run the project locally.
 
 ## Author
