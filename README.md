@@ -73,13 +73,17 @@ prakruthi-portfolio/
 
 ## 🚀 Getting Started
 
+Follow these steps to run the project locally.
+
  Prerequisites
 
  - Node.js
  - npm
  - Git
 
-Follow these steps to run the project locally.
+
+
+
 
 ## Author
 
