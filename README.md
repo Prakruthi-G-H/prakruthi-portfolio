@@ -75,6 +75,8 @@ prakruthi-portfolio/
 
  Prerequisites
 
+ - Node.js
+
 Follow these steps to run the project locally.
 
 ## Author
