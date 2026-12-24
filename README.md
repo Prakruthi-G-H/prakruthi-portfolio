@@ -76,6 +76,7 @@ prakruthi-portfolio/
  Prerequisites
 
  - Node.js
+ - npm
 
 Follow these steps to run the project locally.
 
