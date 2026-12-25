@@ -81,7 +81,7 @@ Follow these steps to run the project locally.
  - npm
  - Git
 
-
+1. Clone the repository
 
 
 
