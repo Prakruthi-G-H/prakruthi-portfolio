@@ -82,7 +82,9 @@ Follow these steps to run the project locally.
  - Git
 
 1. Clone the repository
-
+``` text
+git clone https://github.com/Prakruthi-G-H/prakruthi-portfolio.git
+```
 
 
 ## Author
