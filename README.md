@@ -89,7 +89,7 @@ git clone https://github.com/Prakruthi-G-H/prakruthi-portfolio.git
 ``` text
 cd prakruthi-portfolio
 ```
-
+3. Install dependencies
 ## Author
 
 Prakruthi G H
