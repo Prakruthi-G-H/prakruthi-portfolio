@@ -90,6 +90,10 @@ git clone https://github.com/Prakruthi-G-H/prakruthi-portfolio.git
 cd prakruthi-portfolio
 ```
 3. Install dependencies
+ ``` text 
+ npm install
+ ```
+   
 ## Author
 
 Prakruthi G H
