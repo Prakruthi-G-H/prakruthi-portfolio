@@ -93,6 +93,7 @@ cd prakruthi-portfolio
  ``` text 
  npm install
  ```
+4. Start the development server
    
 ## Author
 
