@@ -97,7 +97,8 @@ cd prakruthi-portfolio
   ``` text 
   npm run dev
   ```
-   
+Open the local URL displayed in your terminal to view the portfolio.
+
 ## Author
 
 Prakruthi G H
