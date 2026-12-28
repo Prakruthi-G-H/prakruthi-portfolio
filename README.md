@@ -100,7 +100,9 @@ cd prakruthi-portfolio
 Open the local URL displayed in your terminal to view the portfolio.
 
 5. Build for production
-   
+   ``` bash
+   npm run build
+   ```
 ## Author
 
 Prakruthi G H
