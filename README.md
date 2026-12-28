@@ -104,6 +104,8 @@ Open the local URL displayed in your terminal to view the portfolio.
    npm run build
    ```
 ## 📌 Portfolio Sections
+
+- Home: Introduction and professional profile.
    
 ## Author
 
