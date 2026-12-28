@@ -103,6 +103,8 @@ Open the local URL displayed in your terminal to view the portfolio.
    ``` bash
    npm run build
    ```
+## 📌 Portfolio Sections
+   
 ## Author
 
 Prakruthi G H
