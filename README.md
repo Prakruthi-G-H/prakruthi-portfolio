@@ -109,6 +109,7 @@ Open the local URL displayed in your terminal to view the portfolio.
 - About: My background and development journey.
 - Skills: Technical skills and technologies.
 - Projects: Practical development projects.
+- Coding Profiles: Programming and problem-solving platforms.
    
 ## Author
 
