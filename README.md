@@ -107,6 +107,7 @@ Open the local URL displayed in your terminal to view the portfolio.
 
 - Home: Introduction and professional profile.
 - About: My background and development journey.
+- Skills: Technical skills and technologies.
    
 ## Author
 
