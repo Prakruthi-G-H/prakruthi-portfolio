@@ -111,6 +111,8 @@ Open the local URL displayed in your terminal to view the portfolio.
 - Projects: Practical development projects.
 - Coding Profiles: Programming and problem-solving platforms.
 - Education: Academic background.
+- Contact: Ways to connect with me.
+
    
 ## Author
 
