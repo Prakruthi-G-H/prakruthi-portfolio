@@ -113,6 +113,7 @@ Open the local URL displayed in your terminal to view the portfolio.
 - Education: Academic background.
 - Contact: Ways to connect with me.
 
+## 🚀 Deployment
    
 ## Author
 
