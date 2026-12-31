@@ -116,6 +116,6 @@ Open the local URL displayed in your terminal to view the portfolio.
 ## 🚀 Deployment
   This portfolio is deployed using **Vercel** and connected to GitHub for automatic deployments whenever changes are pushed to the main branch.
    
-## Author
+## 👩‍💻 About Me
 
 Prakruthi G H
