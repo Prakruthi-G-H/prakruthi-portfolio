@@ -114,7 +114,7 @@ Open the local URL displayed in your terminal to view the portfolio.
 - Contact: Ways to connect with me.
 
 ## 🚀 Deployment
-   This portfolio is deployed using Vercel and connected to GitHub for automatic deployments whenever changes are pushed to the main branch.
+  This portfolio is deployed using **Vercel** and connected to GitHub for automatic deployments whenever changes are pushed to the main branch.
    
 ## Author
 
