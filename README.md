@@ -117,5 +117,5 @@ Open the local URL displayed in your terminal to view the portfolio.
   This portfolio is deployed using **Vercel** and connected to GitHub for automatic deployments whenever changes are pushed to the main branch.
    
 ## 👩‍💻 About Me
-
+   I'm continuously learning and developing my skills in Java, Spring Boot, SQL, React.js, and full-stack application development.
 Prakruthi G H
