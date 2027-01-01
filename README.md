@@ -122,3 +122,4 @@ Open the local URL displayed in your terminal to view the portfolio.
    I believe in learning by doing, building practical projects, and improving through consistent practice.
 
 ## 🔗 Connect With Me
+- LinkedIn: Prakruthi G H
