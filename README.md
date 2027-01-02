@@ -123,3 +123,4 @@ Open the local URL displayed in your terminal to view the portfolio.
 
 ## 🔗 Connect With Me
 - LinkedIn: Prakruthi G H
+- GitHub: Prakruthi-G-H
